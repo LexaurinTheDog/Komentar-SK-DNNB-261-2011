@@ -55,7 +55,7 @@ Pri každej jednotke je najprv uvedené doslovné znenie a potom výklad: účel
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; text zákona sa nemenil. Výklad vychádza z textu zákona, jeho systematiky a poznámok pod čiarou. Pri tvorbe neboli použité komerčné právne databázy. **Judikatúra nie je súčasťou tejto verzie komentára.** Iné právne predpisy sa spomínajú len v rozsahu, v akom ich uvádza samotný zákon, jeho poznámky pod čiarou alebo údaje o predpise na Slov-Lexe.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené kontrolným súčtom SHA-256; text zákona sa nemenil. Výklad vychádza z textu zákona, jeho systematiky a poznámok pod čiarou. Pri tvorbe neboli použité komerčné právne databázy. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md).** Iné právne predpisy sa spomínajú len v rozsahu, v akom ich uvádza samotný zákon, jeho poznámky pod čiarou alebo údaje o predpise na Slov-Lexe.
 
 ## Licencia a výhrada
 

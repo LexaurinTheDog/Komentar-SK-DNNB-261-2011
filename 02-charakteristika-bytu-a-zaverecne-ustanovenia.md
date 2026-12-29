@@ -55,6 +55,14 @@ Požiadavky na konečné povrchové úpravy znamenajú, že náhradný byt sa mu
 
 *Príklad:* Dvojizbový byt má 56 m² vnútornej plochy a lodžiu s výmerou 7 m². Celková podlahová plocha 63 m² prekračuje limit 60 m² podľa ods. 1 písm. c). Lodžia navyše presahuje 10 % podlahovej plochy (6,3 m²), takže byt nespĺňa ani ods. 3.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžo/276/2015](https://obcan.justice.sk/content/public/item/e2798349-5e3f-486f-953a-69ddae085a85) — 27. 9. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžo-276-2015.md)
+  > „Jediným zákonným kritériom náhradného bytu je jeho rozloha, vymedzená v súvislosti s počtom osôb, maximálnej a minimálnej výmere, v § 11 ods. 1 zákona č. 261/2011 Z.z. a kritéria, ktoré sú vymedzené v ďalších ustanoveniach § 11,v ktorých zákonodarca konštatuje aké časti bytu sa do podlahovej plochy výmery zahrňujú, započítavajú a v akom rozsahu … aká povrchová úprava podláh má byť v jednotlivých častiach náhradného bytu realizovaná.“
+  >
+  > „Zákonodarca bližšie kritéria pre rozhodovanie o priznaní nároku na bytovú náhradu (čo do špecifikácie, vymedzenia bytovej náhrady) než v § 11 zákona č. 261/2011 Z.z. neupravuje, preto je potrebné pre rozhodovanie, v prípade priznania nároku, bytovú náhradu vymedziť v súlade s úpravou § 5 ods. 6 zákona č. 260/2011 Z.z. vo väzbe na ustanovenie § 11 ods. 1 zákona č. 261/2011 Z.z..“
+  *Poznámka:* Rozhodnutie hovorí o maximálnej a minimálnej výmere náhradného bytu viazanej na počet osôb; výňatok aktuálneho znenia § 11 ods. 1 uvádza len najvyššiu podlahovú plochu podľa počtu obytných miestností.
+
 ### § 13a — Zrušovacie ustanovenie
 
 **Znenie predpisu:**
